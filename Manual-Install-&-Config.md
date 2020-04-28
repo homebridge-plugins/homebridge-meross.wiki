@@ -12,7 +12,7 @@ npm install -g --unsafe-perm homebridge-meross
 
 ### Config without Config-UI-X
 
-- Edit your `config.json` to include the plug `name`, `deviceUrl`, `hardwareVersion`, `channel`,
+- Edit your `config.json` to include the plug `name`, `deviceUrl`, `model`, `channel`,
   `messageId`, `timestamp`, & `sign`.
 
 ### config.json Configuration
@@ -31,8 +31,8 @@ npm install -g --unsafe-perm homebridge-meross
     {
       "accessory": "Meross",
       "name": "Bedroom lamp",
-      "deviceUrl": "http://192.168.1.5",
-      "hardwareVersion": 1,
+      "deviceUrl": "192.168.1.5",
+      "model": "MS425",
       "channel": 0,
       "messageId": "ea3a20d62868f6c709b6e1b8aeab1ecc",
       "timestamp": 1550640748,
@@ -41,8 +41,8 @@ npm install -g --unsafe-perm homebridge-meross
     {
       "accessory": "Meross",
       "name": "Entertainment center lights",
-      "deviceUrl": "http://192.168.1.6",
-      "hardwareVersion": 2,
+      "deviceUrl": "192.168.1.6",
+      "model": "MSS620",
       "channel": 0,
       "messageId": "ea3a20d62868f6c709b6e1b8aeab1ecc",
       "timestamp": 1550640748,
