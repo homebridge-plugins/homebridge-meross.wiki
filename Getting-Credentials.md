@@ -5,6 +5,12 @@
 If you're setting this plug up fresh, make sure you go through the
 typical Meross app for the initial setup.
 
+## HTTP Catcher
+
+![HTTP_CATCHER](https://github.com/donavanbecker/homebridge-meross/blob/master/meross/HTTP_Catcher.mov?raw=true)
+
+
+## Charles Proxy
 You will also have to obtain some information that the Meross mobile
 app uses in its HTTP request headers. The [Charles](https://www.charlesproxy.com)
 proxy application can be used to sniff the network requests sent from the iOS app.
