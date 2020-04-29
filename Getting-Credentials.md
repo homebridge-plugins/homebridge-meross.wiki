@@ -9,10 +9,9 @@ typical Meross app for the initial setup.
 
 <span align="center">
   
-<img src='https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov' />
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
 
 </span>
-
 
 ## Charles Proxy
 You will also have to obtain some information that the Meross mobile
