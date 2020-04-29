@@ -7,6 +7,15 @@ typical Meross app for the initial setup.
 
 ## HTTP Catcher
 
+- Download and Install [HTTP Catcher](https://apps.apple.com/us/app/http-catcher/id1445874902).
+- Click Configure and then Allow to setup/enable VPN.
+- Then Click Start to start collecting requests.
+- You will now go into the meross app and turn on the outlet that you want to first setup.
+- Return to the [HTTP Catcher](https://apps.apple.com/us/app/http-catcher/id1445874902) App, Search for the IP Address of your meross plug in `Search URL`.
+- You will see an `application/json` Post to `/config`, with a `200` Response.
+- Click into that and hit Response header.
+- From there you will find the `sign`,`timestamp`, and `messageId`.
+
 <span align="center">
   
 <a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
