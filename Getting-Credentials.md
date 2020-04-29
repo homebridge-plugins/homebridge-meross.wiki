@@ -9,7 +9,7 @@ typical Meross app for the initial setup.
 
 <span align="center">
   
-<img src='https://github.com/donavanbecker/homebridge-meross/blob/master/meross/HTTP_Catcher.mov' />
+<img src='https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov' />
 
 </span>
 
