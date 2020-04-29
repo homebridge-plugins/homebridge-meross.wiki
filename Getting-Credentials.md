@@ -7,8 +7,11 @@ typical Meross app for the initial setup.
 
 ## HTTP Catcher
 
-![HTTP_CATCHER](https://github.com/donavanbecker/homebridge-meross/blob/master/meross/HTTP_Catcher.mov?raw=true)
+<span align="center">
+  
+<img src='https://github.com/donavanbecker/homebridge-meross/blob/master/meross/HTTP_Catcher.mov' />
 
+</span>
 
 ## Charles Proxy
 You will also have to obtain some information that the Meross mobile
