@@ -18,7 +18,7 @@ typical Meross app for the initial setup.
 
 <span align="center">
   
-<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov" width="200px"></a>
 
 </span>
 
