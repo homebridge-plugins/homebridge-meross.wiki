@@ -16,9 +16,12 @@ typical Meross app for the initial setup.
 - Click into that and hit Response header.
 - From there you will find the `sign`,`timestamp`, and `messageId`.
 
+
+![setup](https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov)
+
 <span align="center">
   
-<a <img src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov" width="200px"></a>
+<img src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov" width="200px"></a>
 
 </span>
 
