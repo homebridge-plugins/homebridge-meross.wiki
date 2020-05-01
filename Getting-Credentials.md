@@ -17,13 +17,18 @@ typical Meross app for the initial setup.
 - From there you will find the `sign`,`timestamp`, and `messageId`.
 
 
-![setup](https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov)
-
 <span align="center">
-  
-<img src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov" width="200px"></a>
 
-</span>
+
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
+
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.m4v" width="200px"></a>
+
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mp4" width="200px"></a>
+
+
+
+ </span>
 
 ## Charles Proxy
 You will also have to obtain some information that the Meross mobile
