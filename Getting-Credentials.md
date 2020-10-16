@@ -22,9 +22,9 @@ typical Meross app for the initial setup.
 
 <a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
 
-<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.m4v" width="200px"></a>
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.m4v?sanitize=true" width="200px"></a>
 
-<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mp4" width="200px"></a>
+<a href="https://github.com/donavanbecker/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mp4?sanitize=true" width="200px"></a>
 
 
 
