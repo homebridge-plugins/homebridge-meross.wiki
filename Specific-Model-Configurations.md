@@ -1,5 +1,5 @@
 
-### MSS-420/MSS-425 - Power Strips
+### MSS-420/MSS-425/MSS-425F - Power Strips
 - If you are configuring a Power Strip, treat each outlet as its own accessory. Each outlet on the strip must be added as a new accessory and provided a different channel number, typically 0 - 4.
 ```
 "accessories": [
