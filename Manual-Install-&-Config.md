@@ -1,7 +1,7 @@
 ## Beta v5.0.0 and After
-## Manual Install & Config
+### Manual Install & Config
 
-### Install without Config-UI-X
+#### Install without Config-UI-X
 
 Assuming you have a working Homebridge setup, this is how you add the
 Meross plug-in:
@@ -11,12 +11,12 @@ npm install -g --unsafe-perm homebridge-meross
 ```
 
 
-### Config without Config-UI-X
+#### Config without Config-UI-X
 
 - Edit your `config.json` to include the plug `name`, `deviceUrl`, `model`, `channel`,
   `messageId`, `timestamp`, & `sign`.
 
-### config.json Configuration
+#### config.json Configuration
 
 - The `name` attribute is how the device name will be displayed in iOS Home app.
 - The `deviceUrl` is the local address of the specific plug.
@@ -58,9 +58,9 @@ npm install -g --unsafe-perm homebridge-meross
 ```
 
 ## v4.0.0 and Before
-## Manual Install & Config
+### Manual Install & Config
 
-### Install without Config-UI-X
+#### Install without Config-UI-X
 
 Assuming you have a working Homebridge setup, this is how you add the
 Meross plug-in:
@@ -70,12 +70,12 @@ npm install -g --unsafe-perm homebridge-meross
 ```
 
 
-### Config without Config-UI-X
+#### Config without Config-UI-X
 
 - Edit your `config.json` to include the plug `name`, `deviceUrl`, `model`, `channel`,
   `messageId`, `timestamp`, & `sign`.
 
-### config.json Configuration
+#### config.json Configuration
 
 - The `name` attribute is how the device name will be displayed in iOS Home app.
 - The `deviceUrl` is the local address of the specific plug.
