@@ -19,16 +19,9 @@ typical Meross app for the initial setup.
 
 <span align="center">
 
-
 <a href="https://github.com/bwp91/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
 
-<a href="https://github.com/bwp91/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.m4v?sanitize=true" width="200px"></a>
-
-<a href="https://github.com/bwp91/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/donavanbecker/homebridge-meross/master/meross/merosssetup.mp4?sanitize=true" width="200px"></a>
-
-
-
- </span>
+</span>
 
 ## Charles Proxy
 You will also have to obtain some information that the Meross mobile
