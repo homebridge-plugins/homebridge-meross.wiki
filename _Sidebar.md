@@ -1,2 +1,3 @@
 **Setup**
 * [[Installation]]
+* [[Getting Credentials]]
