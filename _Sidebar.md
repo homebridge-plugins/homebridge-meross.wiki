@@ -7,6 +7,7 @@
 * [[Uninstallation]]
 
 **Features**
+* [[Supported Devices]]
 * [[Cloud Devices]]
 * [[Local Devices]]
 
