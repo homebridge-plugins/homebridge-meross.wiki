@@ -1,3 +1,5 @@
+The plugin can control supported devices on your local network without the need for your Meross credentials in the configuration.
+
 ## Version 6
 
 This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign`. Instead, the plugin uses an account 'key' which it uses to generate these values.
