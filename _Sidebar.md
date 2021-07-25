@@ -7,6 +7,10 @@
 * [[Node Version]]
 * [[Uninstallation]]
 
+**Features**
+* [[Cloud Devices]]
+* [[Local Devices]]
+
 **Help/About**
 
 - [[Common Errors]]
