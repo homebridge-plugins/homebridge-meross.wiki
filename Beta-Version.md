@@ -21,13 +21,13 @@ If Homebridge is installed using Docker use the following commands.
 To install the beta version:
 
 ```bash
-docker exec <container-name> npm install --unsafe-perm homebridge-meross@beta
+docker exec <container-name> npm install homebridge-meross@beta
 ```
 
 To revert back to the latest stable version:
 
 ```bash
-docker exec <container-name> npm install --unsafe-perm homebridge-meross@latest
+docker exec <container-name> npm install homebridge-meross@latest
 ```
 
 ### Homebridge (CLI)
