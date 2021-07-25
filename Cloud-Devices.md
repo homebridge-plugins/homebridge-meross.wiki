@@ -1,0 +1,1 @@
+If you enter your Meross username and password in the configuration then the plugin will download a list of your supported devices into HomeKit.
