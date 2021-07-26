@@ -1,4 +1,4 @@
-## Version 6
+## Version 6
 
 Under development
 
