@@ -1,4 +1,10 @@
-## v5
+## Version 6
+
+Under development
+
+## Version 5
+
+### Local Devices
 
 - The `name` attribute is how the device name will be displayed in iOS Home app.
 - The `deviceUrl` is the local address of the specific plug.
@@ -39,7 +45,7 @@
 }
 ```
 
-## v4 & Before
+## Version 4 and below
 
 - The `name` attribute is how the device name will be displayed in iOS Home app.
 - The `deviceUrl` is the local address of the specific plug.
