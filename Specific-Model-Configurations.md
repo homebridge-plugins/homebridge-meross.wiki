@@ -1,6 +1,11 @@
-## Beta v5.0.0 and After
+## Version 6
+
+## Version 5
+
 ### MSS-420/MSS-425/MSS-425F - Power Strips
+
 - If you are configuring a Power Strip, treat each outlet as its own accessory. Each outlet on the strip must be added as a new accessory and provided a different channel number, typically 0 - 4.
+
 ```json
 {
   "platform": [
@@ -55,6 +60,7 @@
 ```
 
 ### MSS-620 - Outdoor Plug with two outlets.
+
 ```json
 {
   "platform": [
@@ -89,6 +95,7 @@
 ```
 
 ### MSS-530H - Plug with 3 outlets.
+
 ```json
 {
   "platform": [
@@ -132,8 +139,10 @@
 }
 ```
 
-## v4.0.0 and Before
+## Version 4 and below
+
 ### MSS-420/MSS-425/MSS-425F - Power Strips
+
 - If you are configuring a Power Strip, treat each outlet as its own accessory. Each outlet on the strip must be added as a new accessory and provided a different channel number, typically 0 - 4.
 ```json
 {
@@ -183,6 +192,7 @@
 ```
 
 ### MSS-620 - Outdoor Plug with two outlets.
+
 ```json
 {
   "accessories": [
@@ -211,6 +221,7 @@
 ```
 
 ### MSS-530H - Plug with 3 outlets.
+
 ```json
 {
   "accessories": [
