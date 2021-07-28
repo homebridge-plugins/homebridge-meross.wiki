@@ -1,1 +1,1 @@
-Coming soon
+For now, see [https://github.com/bwp91/homebridge-meross/issues/300](https://github.com/bwp91/homebridge-meross/issues/300).
