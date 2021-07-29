@@ -6,6 +6,8 @@ Under development
 
 ### Local Devices
 
+See [[Specific Model Configurations]] for example configurations for multi-channel devices.
+
 - The `name` attribute is how the device name will be displayed in iOS Home app.
 - The `deviceUrl` is the local address of the specific plug.
   - Hint: Toggle the plug in the Meross app multiple times to see Charles send requests for that plug.
