@@ -91,7 +91,7 @@ Example:
       "showAs": "outlet",
       "deviceUrl": "192.168.2.18",
       "channelCount": 2,
-      "hideChannels: "0,2",
+      "hideChannels": "0,2",
       "firmwareRevision": "4.1.32",
       "overrideLogging": "debug"
    }
