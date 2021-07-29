@@ -29,7 +29,7 @@ typical Meross app for the initial setup.
 - Click into that and hit Response header.
 - From there you will find the `sign`,`timestamp`, and `messageId`.
 
-<a href="https://github.com/bwp91/homebridge-meross"><img alt="homebridge-meross" src="https://raw.githubusercontent.com/bwp91/homebridge-meross/master/meross/merosssetup.mov?sanitize=true" width="200px"></a>
+<img alt="homebridge-meross" src="https://user-images.githubusercontent.com/43026681/127475296-d2824a6a-6a22-4482-9e07-d1b27ec92f68.mov" width="200px">
 
 ### Charles Proxy
 You will also have to obtain some information that the Meross mobile app uses in its HTTP request headers. The [Charles](https://www.charlesproxy.com) proxy application can be used to sniff the network requests sent from the iOS app.
