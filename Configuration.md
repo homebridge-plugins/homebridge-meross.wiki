@@ -88,7 +88,7 @@ Example:
       "name": "Kitchen Multi-Plug",
       "connection": "local",
       "model": "MSS620",
-      "showAs": "outlet,
+      "showAs": "outlet",
       "deviceUrl": "192.168.2.18",
       "channelCount": 2,
       "hideChannels: "0,2",
