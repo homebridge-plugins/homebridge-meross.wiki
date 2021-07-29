@@ -65,18 +65,18 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>
 
 An array of objects to define custom options for your Meross devices.
-* `name` - 
-* `serialNumber` - 
-* `connection` - 
-* `ignoreDevice` - 
-* `model` - 
-* `showAs` - 
-* `deviceUrl` - 
-* `channelCount` - 
-* `hideChannels` - 
-* `garageDoorOpeningTime` - 
-* `reversePolarity` - 
-* `firmwareRevision` - 
+* `name` - A label for this device, will be used as the HomeKit name if setting up a local device (required)
+* `serialNumber` - The serial number (or uuid) of this device (required)
+* `connection` - Should be `"cloud"` (default) or `"local"` (required)
+* `ignoreDevice` - If `true`, this accessory will be removed and ignored from HomeKit
+* `model` - The device model
+* `showAs` - Expose this device as a HomeKit Switch (`"default"`) or Outlet (`"outlet"`)
+* `deviceUrl` - The IP address of this device (required only if connection is `"local"`)
+* `channelCount` - The number of separate controllable switches/outlets this device has (required only if connection is `"local"`)
+* `hideChannels` - A comma separated list of channels to hide for this device. Use `"0"` to hide the 'All On/Off' accessory. For example `"0"` or `"0,1,2"`
+* `garageDoorOpeningTime` - The number of seconds for which it takes the garage door to open/close (only applies to garage models)
+* `reversePolarity` - If `true`, the plugin will reverse the open/close commands that it sends (only applies to rolling motor models)
+* `firmwareRevision` - Optionally override the firmware version for this device. Can be used to override firmware to hide HomeKit firmware update available messages
 * `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
 
 Example:
