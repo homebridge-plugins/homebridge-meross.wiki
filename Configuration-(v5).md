@@ -1,7 +1,3 @@
-## Version 6
-
-Under development
-
 ## Version 5
 
 ### Local Devices
