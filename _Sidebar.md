@@ -1,7 +1,6 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
-* [[Specific Model Configurations]]
 * [[Beta Version]]
 * [[Node Version]]
 * [[Uninstallation]]
