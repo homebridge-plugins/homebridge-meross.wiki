@@ -65,6 +65,38 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>
 
 An array of objects to define custom options for your Meross devices.
+* `name` - 
+* `serialNumber` - 
+* `connection` - 
+* `ignoreDevice` - 
+* `model` - 
+* `showAs` - 
+* `deviceUrl` - 
+* `channelCount` - 
+* `hideChannels` - 
+* `garageDoorOpeningTime` - 
+* `reversePolarity` - 
+* `firmwareRevision` - 
+* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
+
+Example:
+
+```json
+"devices": [
+   {
+      "deviceId": "20091234567890123abcdef123456789",
+      "name": "Kitchen Multi-Plug",
+      "connection": "local",
+      "model": "MSS620",
+      "showAs": "outlet,
+      "deviceUrl": "192.168.2.18",
+      "channelCount": 2,
+      "hideChannels: "0,2",
+      "firmwareRevision": "4.1.32",
+      "overrideLogging": "debug"
+   }
+]
+```
 
 </td>
 </tr>
