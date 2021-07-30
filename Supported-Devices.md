@@ -12,7 +12,7 @@
 <tr>
 <td colspan="4">
 
-## Switches
+## Switches/Outlets
 
 </td>
 </tr>
