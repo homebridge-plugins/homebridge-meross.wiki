@@ -27,6 +27,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSS425E</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS620</td>
 <td align="center">🟢</td>
 <td align="center"></td>
