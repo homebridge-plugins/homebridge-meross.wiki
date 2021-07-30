@@ -1,5 +1,5 @@
-* This is a non-exhaustive list of supported devices
-* If you have a device to add to this list, please comment on [this issue](https://github.com/bwp91/homebridge-meross/issues/300).
+* This is a non-exhaustive list of supported devices that have been confirmed to work with the latest version of the plugin
+* If you have a device to add to this list, please comment on [this issue](https://github.com/bwp91/homebridge-meross/issues/300)
 
 ### Supported Devices
 
