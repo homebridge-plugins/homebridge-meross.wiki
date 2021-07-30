@@ -34,11 +34,11 @@
 <tr>
 <td>MSS620</td>
 <td align="center">🟢</td>
-<td align="center"></td>
+<td align="center">⁉️</td>
 </tr>
 <tr>
 <td>MSS630</td>
-<td align="center"></td>
+<td align="center">⁉️</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
