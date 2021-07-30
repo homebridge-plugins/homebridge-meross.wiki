@@ -30,13 +30,13 @@ Add the following to your configuration file in the appropriate place. The follo
 </thead>
 <tr>
 <td><code>cloudRefreshRate</code></td>
-<td align="center"><code>integer</code></td>
+<td align="center"><code>int</code></td>
 <td align="center"><code>0</code></td>
 <td>Number of seconds between polls to devices using cloud connection. Should not be needed since the plugin supports real-time updates. Leave at <code>0</code> to disable polling, otherwise must be <code>30</code> or more.</td>
 </tr>
 <tr>
 <td><code>refreshRate</code></td>
-<td align="center"><code>integer</code></td>
+<td align="center"><code>int</code></td>
 <td align="center"><code>5</code></td>
 <td>Number of seconds between polls to local Meross devices. Set to <code>0</code> to disable polling, otherwise must be <code>5</code> or more.</td>
 </tr>
