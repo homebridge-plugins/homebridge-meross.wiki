@@ -49,7 +49,7 @@
 </td>
 </tr>
 <tr>
-<td>MSL120</td>
+<td>MSL120/D</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
