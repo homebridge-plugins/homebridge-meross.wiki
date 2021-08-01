@@ -10,4 +10,5 @@ You can use the 'Hide From HomeKit' configuration option to remove and ignore an
 
 #### Benefits of Local Control (over cloud control)
 
+* Stability - if your internet connection goes down or there is a cloud outage, your devices will continue to work
 * Privacy - you can block your devices from the internet and they will continue to function with Homebridge
