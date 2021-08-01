@@ -1,8 +1,11 @@
 The plugin can control supported devices on your local network without the need for your Meross credentials in the configuration.
 
+It is recommended to give your devices fixed IPs from your router.
+
 #### Benefits of Local Control (over cloud control)
 
 * Privacy - you can block your devices from the internet and they will continue to function with Homebridge
+* Stability - if your internet connection goes down or there is a cloud outage, your devices will continue to work
 
 #### Benefits of Cloud Control (over local control)
 
