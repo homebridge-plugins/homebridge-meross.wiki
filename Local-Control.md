@@ -1,5 +1,15 @@
 The plugin can control supported devices on your local network without the need for your Meross credentials in the configuration.
 
+#### Benefits of Local Control (over cloud control)
+
+* Privacy - you can block your devices from the internet and they will continue to function with Homebridge
+
+#### Benefits of Cloud Control (over local control)
+
+* Easier setup - no need to enter the device's IP in the configuration
+* Remote devices - device does not need to be on the same network as Homebridge
+* Real-time updates - if a device is controlled outside of Homebridge (e.g. physically) then the change will appear instantly in HomeKit (no need for polling unlike local control)
+
 ## Version 6
 
 This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign`. Instead, the plugin uses an account 'key' which it uses to generate these values.
