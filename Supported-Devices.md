@@ -1,14 +1,12 @@
-* This is a non-exhaustive list of supported devices that have been confirmed to work with the latest version of the plugin
-* If you have a device to add to this list, please comment on [this issue](https://github.com/bwp91/homebridge-meross/issues/300)
-
-### Supported Devices
-
 <table>
 <thead>
 <th>Device</th>
 <th>Cloud Support</th>
 <th>Local Support</th>
 </thead>
+<tr>
+<td colspan="4"><i>If you have a device to add to this list or confirm support for, please comment on <a href="https://github.com/bwp91/homebridge-meross/issues/300">this issue</a></i></td>
+</tr>
 <tr>
 <td colspan="4">
 
