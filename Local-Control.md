@@ -12,14 +12,22 @@ The plugin can control supported devices on your local network without the need 
 
 ## Version 6
 
-This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign`. Instead, the plugin uses an account 'key' which it uses to generate these values.
+> **Note from v5**  
+    This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign` - the user key now generates these
+
+The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been setup in the Meross app logged into this account.
+
+#### User Key Setup
 
 * If you have configured your Meross username and password into the plugin then the plugin will already have access to this 'key' so no action is needed
 * If you don't have your Meross username and password configured then you need to find and configure this key manually
   * **Easier Method**: You can find this key by enabling plugin debug mode and entering your Meross username and password into the configuration once. Restart the plugin and your 'key' will be shown in the log. You can then remove your Meross username and password from the configuration again and enter the key.
   * **Harder Method**: You can [see the structure](https://github.com/bwp91/homebridge-meross/blob/a5a3b1418db0c3e9deb19d993a55120330c584a0/lib/connection/cloud/http.js#L19) of the HTTP request the plugin uses and you can use this to mimic your own HTTP request
 
-Once you have entered the 'key' into the configuration, you can remove the `messageId`, `timestamp`, and `sign` values that you have for each of your devices.
+#### Device Setup
+
+* In the 'Device Settings' section of the configuration, add an entry for each of your devices to control locally
+* In the 'Connection Type' field, enter the local IP address of the device e.g. `192.168.1.23`
 
 ## Version 5 and below
 
