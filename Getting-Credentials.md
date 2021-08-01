@@ -1,1 +1,1 @@
-See [[Local Devices]].
+See [[Local Control]].
