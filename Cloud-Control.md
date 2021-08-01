@@ -8,6 +8,6 @@ You can use the 'Hide From HomeKit' configuration option to remove and ignore an
 * Remote devices - device does not need to be on the same network as Homebridge
 * Real-time updates - if a device is controlled outside of Homebridge (e.g. physically) then the change will appear instantly in HomeKit (no need for polling unlike local control)
 
-#### Benefits of Local Control (over cloud control)
+#### Benefits of Local Control (over cloud control)
 
 * Privacy - you can block your devices from the internet and they will continue to function with Homebridge
