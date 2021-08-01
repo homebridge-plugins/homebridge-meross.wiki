@@ -16,7 +16,7 @@ Add the following to your configuration file in the appropriate place. The follo
 
 * ⚠️ The `"platform": "Meross"` line **must not** be changed
 * For cloud device control, enter your `username` and `password`
-* For local device control, enter your `username` and `password` OR your `userkey` ([read more](https://github.com/bwp91/homebridge-meross/wiki/Local-Devices#version-6))
+* For local device control, enter your `username` and `password` OR your `userkey` ([read more](https://github.com/bwp91/homebridge-meross/wiki/Local-Control#version-6))
 * You can optionally use a `base64`-encoded version of your password
 
 ## Optional Settings
