@@ -15,7 +15,7 @@
 </td>
 </tr>
 <tr>
-<td>MSS110</td>
+<td>MSS110/1/2</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
@@ -85,6 +85,11 @@
 ## Lights
 
 </td>
+</tr>
+<tr>
+<td>MPD100</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL100/D</td>
