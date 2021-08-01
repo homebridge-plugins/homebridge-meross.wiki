@@ -7,8 +7,8 @@
 
 **Features**
 * [[Supported Devices]]
-* [[Cloud Devices]]
-* [[Local Devices]]
+* [[Cloud Control]]
+* [[Local Control]]
 
 **Help/About**
 
