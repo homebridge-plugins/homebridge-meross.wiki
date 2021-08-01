@@ -15,10 +15,12 @@ It is recommended to give your devices fixed IPs from your router.
 
 ## Version 6
 
+The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been setup in the Meross app logged into this account.
+
+
 > **Note from v5**  
     This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign` - the user key now generates these
 
-The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been setup in the Meross app logged into this account.
 
 #### User Key Setup
 
