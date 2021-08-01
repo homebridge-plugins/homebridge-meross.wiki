@@ -97,9 +97,9 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL320</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td>MSL320/M</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL420</td>
