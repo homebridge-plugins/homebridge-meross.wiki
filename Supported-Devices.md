@@ -160,4 +160,21 @@
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
+<tr>
+<td colspan="3">
+
+## Sensors
+
+</td>
+</tr>
+<tr>
+<td>MSH300</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MS100</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
 </table>
