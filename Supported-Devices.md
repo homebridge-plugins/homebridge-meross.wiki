@@ -40,7 +40,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS510/M/X</td>
+<td>MSS510/H/M/X</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
@@ -50,9 +50,9 @@
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSS550/X</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td>MSS550/L/X</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS5X0</td>
