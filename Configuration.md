@@ -59,45 +59,45 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
 </tr>
 <tr>
-<td><code>devices</code></td>
+<td><code>singleDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
-<td>
-
-An array of objects to define custom options for your Meross devices.
-* `name` - A label for this device, will be used as the HomeKit name if setting up a local device (required)
-* `serialNumber` - The serial number (or uuid) of this device (required)
-* `connection` - Should be `"cloud"` (default) or `"local"` (required)
-* `ignoreDevice` - If `true`, this accessory will be removed and ignored from HomeKit
-* `model` - The device model
-* `showAs` - Expose this device as a HomeKit Switch (`"default"`) or Outlet (`"outlet"`)
-* `deviceUrl` - The IP address of this device (required only if connection is `"local"`)
-* `channelCount` - The number of separate controllable switches/outlets this device has (required only if connection is `"local"`)
-* `hideChannels` - A comma separated list of channels to hide for this device. Use `"0"` to hide the 'All On/Off' accessory. For example `"0"` or `"0,1,2"`
-* `garageDoorOpeningTime` - The number of seconds for which it takes the garage door to open/close (only applies to garage models)
-* `reversePolarity` - If `true`, the plugin will reverse the open/close commands that it sends (only applies to rolling motor models)
-* `firmwareRevision` - Optionally override the firmware version for this device. Can be used to override firmware to hide HomeKit firmware update available messages
-* `overrideLogging` - Override global logging setting for this device. Can be `default` (follows global setting), `standard` for standard logging, `debug` for debug logging or `disable` to disable accessory logging
-
-Example:
-
-```json
-"devices": [
-   {
-      "deviceId": "20091234567890123abcdef123456789",
-      "name": "Kitchen Multi-Plug",
-      "connection": "local",
-      "model": "MSS620",
-      "showAs": "outlet",
-      "deviceUrl": "192.168.2.18",
-      "channelCount": 2,
-      "hideChannels": "0,2",
-      "firmwareRevision": "4.1.32",
-      "overrideLogging": "debug"
-   }
-]
-```
-
-</td>
+<td>Optional settings for single-channel Meross switches and outlets.<br>See [[Single Channel Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>multiDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for multi-channel Meross switches and outlets.<br>See [[Multi Channel Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>lightDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross light dimmers/bulbs/strips.<br>See [[Light Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>diffuserDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross diffuser devices.<br>See [[Diffuser Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>garageDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross garage devices.<br>See [[Garage Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>rollerDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross rolling motor devices.<br>See [[Roller Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
+<td><code>sensorDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings Meross sensor hubs and subdevices.<br>See [[Sensor Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 </table>
