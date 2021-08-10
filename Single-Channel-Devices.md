@@ -149,3 +149,31 @@ Override global logging setting for this device.
 
 ### Examples
 
+An example for a single channel outlet device (that provides energy data) to show as an outlet and to set the `OutletInUse` state to true only when the when power is over 5W:
+
+```json
+"singleDevices": [
+   {
+      "name": "Fan Outlet",
+      "serialNumber": "2009############################",
+      "showAs": "outlet",
+      "inUsePowerThreshold": 5
+   }
+]
+```
+
+The same example as above, but using local connection mode (by providing the `deviceUrl`, `model` and optionally `firmwareRevision`:
+
+```json
+"singleDevices": [
+   {
+      "name": "Fan Outlet",
+      "serialNumber": "2009############################",
+      "deviceUrl": "192.168.1.34",
+      "model": "MSS310",
+      "showAs": "outlet",
+      "inUsePowerThreshold": 5,
+      "firmwareRevision": "2.1.17"
+   }
+]
+```
