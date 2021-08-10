@@ -150,3 +150,32 @@ Override global logging setting for this device.
 </table>
 
 ### Examples
+
+An example for a multi channel outlet device opting to hide the 'All On/Off' accessory:
+
+```json
+"multiDevices": [
+   {
+      "name": "Extension Lead",
+      "serialNumber": "2009############################",
+      "showAs": "outlet",
+      "hideChannels": "0"
+   }
+]
+```
+
+The same example as above, also hiding channel 2, but using local connection mode (by providing the `deviceUrl`, `model` and optionally `firmwareRevision`:
+
+```json
+"multiDevices": [
+   {
+      "name": "Extension Lead",
+      "serialNumber": "2009############################",
+      "deviceUrl": "192.168.1.33",
+      "model": "MSS420",
+      "showAs": "outlet",
+      "hideChannels": "0,2",
+      "firmwareRevision": "2.1.0"
+   }
+]
+```
