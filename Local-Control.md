@@ -32,7 +32,7 @@ The plugin uses an account 'user key' which is linked to your Meross account. Th
 #### Device Setup
 
 * In the 'Device Settings' section of the configuration, add an entry for each of your devices to control locally
-* In the 'Connection Type' field, enter the local IP address of the device e.g. `192.168.1.23`
+* In the 'Connection Type' field, enter the local IP address of the device e.g. `192.168.1.23`, you also need to set the `model` and optionally the `firmwareRevision`
 
 ## Version 5 and below
 
