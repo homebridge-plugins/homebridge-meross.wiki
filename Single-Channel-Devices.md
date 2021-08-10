@@ -110,11 +110,7 @@ Expose this device as a different HomeKit accessory type.
 <td align="center">No</td>
 <td align="center"><code>0</code></td>
 <td align="center"><code>0</code></td>
-<td>
-
-HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.
-
-</td>
+<td>HomeKit will set the 'In Use' status of outlet devices to true when the wattage is above this number.</td>
 </tr>
 <tr>
 <td><code>firmwareRevision</code></td>
@@ -122,11 +118,7 @@ HomeKit will set the 'In Use' status of outlet devices to true when the wattage 
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>
-
-For local devices, HomeKit will show this as the firmware version.
-
-</td>
+<td>For local devices, HomeKit will show this as the firmware version.</td>
 </tr>
 <tr>
 <td><code>userkey</code></td>
@@ -134,11 +126,7 @@ For local devices, HomeKit will show this as the firmware version.
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>
-
-Override the user key for this device if it is registered to a different Meross account.
-
-</td>
+<td>Override the user key for this device if it is registered to a different Meross account.</td>
 </tr>
 <tr>
 <td><code>overrideLogging</code></td>
