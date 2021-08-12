@@ -15,10 +15,21 @@
 </td>
 </tr>
 <tr>
-<td>MSS110/1/2</td>
+<td>HP100A</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
+<tr>
+<td>MSS110/R/1/2</td>
+<td align="center">⁉️</td>
+<td align="center">⁉️</td>
+</tr>
+<tr>
+<td>MSS120B</td>
+<td align="center">⁉️</td>
+<td align="center">⁉️</td>
+</tr>
+
 <tr>
 <td>MSS210/N</td>
 <td align="center">🟢</td>
@@ -50,7 +61,7 @@
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSS550/L/X</td>
+<td>MSS550/K/L/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -92,12 +103,12 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL100/D</td>
+<td>MSL100/D/R</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSL120/B/D</td>
+<td>MSL120/B/D/DR</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -117,7 +128,7 @@
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSS560</td>
+<td>MSS560/X</td>
 <td align="center">⁉️</td>
 <td align="center">⁉️</td>
 </tr>
@@ -157,8 +168,8 @@
 </tr>
 <tr>
 <td>MSG200</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="3">
