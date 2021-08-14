@@ -80,6 +80,7 @@ Set the model for this device. One of:
 * `"MSS510M"`
 * `"MSS510X"`
 * `"MSS550"`
+* `"MSS550K"`
 * `"MSS550L"`
 * `"MSS550X"`
 * `"MSS5X0"`
