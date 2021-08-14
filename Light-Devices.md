@@ -85,7 +85,7 @@ Set the model for this device. One of:
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
 <td align="center"><code>1</code></td>
-<td align="center">1</td>
+<td align="center"><code>1</code></td>
 <td>A minimum step for the brightness slider in the Home app.</td>
 </tr>
 <tr>
