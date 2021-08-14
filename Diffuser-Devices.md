@@ -1,4 +1,4 @@
-Use the 'Diffuser Devices' (`diffuserDevices[]`) configuration section to customise how your light diffuser devices are exposed to HomeKit. 
+Use the 'Diffuser Devices' (`diffuserDevices[]`) configuration section to customise how your diffuser devices are exposed to HomeKit. 
 
 See [[Supported Devices]] to see which devices can be customised using this section.
 
