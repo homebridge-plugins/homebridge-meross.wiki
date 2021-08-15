@@ -108,7 +108,7 @@
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSL120/B/D/DR</td>
+<td>MSL120/B/D/DR/J</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
