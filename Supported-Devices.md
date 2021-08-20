@@ -26,8 +26,8 @@
 </tr>
 <tr>
 <td>MSS120B</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 
 <tr>
