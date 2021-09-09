@@ -16,13 +16,13 @@
 </tr>
 <tr>
 <td>HP100A</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS110/R/1/2</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td>MSS110/R/RTL/1/2</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS120B</td>
@@ -31,7 +31,7 @@
 </tr>
 
 <tr>
-<td>MSS210/N</td>
+<td>MSS210/N/RTL</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -52,13 +52,13 @@
 </tr>
 <tr>
 <td>MSS510/H/M/X</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS530/H</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS550/K/L/X</td>
@@ -67,28 +67,28 @@
 </tr>
 <tr>
 <td>MSS5X0</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS620/B/S</td>
 <td align="center">🟢</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS630</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS710</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS810</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="3">
@@ -98,14 +98,19 @@
 </td>
 </tr>
 <tr>
+<td>MDL110M</td>
+<td align="center">⁉️</td>
+<td align="center">⁉️</td>
+</tr>
+<tr>
 <td>MPD100</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL100/D/R</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL120/B/D/DR/J</td>
@@ -113,34 +118,39 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL320/M</td>
+<td>MSL210</td>
+<td align="center">⁉️</td>
+<td align="center">⁉️</td>
+</tr>
+<tr>
+<td>MSL320/C/CP/M</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL420</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL430</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS560/X</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS565</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS570/X</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td colspan="3">
@@ -185,6 +195,11 @@
 </tr>
 <tr>
 <td>→ MS100</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MTS100V3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
