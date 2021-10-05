@@ -51,6 +51,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSS426S</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS510/H/M/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -71,7 +76,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS620/B/S</td>
+<td>MSS620/B/BR/R/S</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -81,7 +86,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS710</td>
+<td>MSS710/R</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -149,6 +154,30 @@
 </tr>
 <tr>
 <td>MSS570/X</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
+## Diffusers
+
+</td>
+</tr>
+<tr>
+<td>MOD100</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
+## Purifiers
+
+</td>
+</tr>
+<tr>
+<td>MAP100</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
