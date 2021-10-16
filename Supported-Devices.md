@@ -51,7 +51,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS426S</td>
+<td>MSS426/S</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -128,7 +128,7 @@
 <td align="center">⁉️</td>
 </tr>
 <tr>
-<td>MSL320/C/CP/M</td>
+<td>MSL320/C/CP/CPR/M</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -221,7 +221,7 @@
 <td colspan="3"><i>Cloud connection required to obtain a list of subdevices per hub</i></td>
 </tr>
 <tr>
-<td>MSH300</td>
+<td>MSH300/HK</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
@@ -232,6 +232,11 @@
 </tr>
 <tr>
 <td>→ MTS100V3</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MTS150</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
