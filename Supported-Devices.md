@@ -143,7 +143,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS560/X</td>
+<td>MSS560/M/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
