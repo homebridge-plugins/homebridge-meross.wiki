@@ -13,7 +13,7 @@ It is recommended to give your devices fixed IPs from your router.
 * Remote devices - device does not need to be on the same network as Homebridge
 * Real-time updates - if a device is controlled outside of Homebridge (e.g. physically) then the change will appear instantly in HomeKit (no need for polling unlike local control)
 
-## Version 6
+## Version 6 & Above
 
 The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been setup in the Meross app logged into this account.
 
@@ -32,9 +32,9 @@ The plugin uses an account 'user key' which is linked to your Meross account. Th
 #### Device Setup
 
 * In the 'Device Settings' section of the configuration, add an entry for each of your devices to control locally
-* In the 'Connection Type' field, enter the local IP address of the device e.g. `192.168.1.23`, you also need to set the `model` and optionally the `firmwareRevision`
+* In the 'Connection Type' field, select 'Force Local Control' and enter the local IP address of the device e.g. `192.168.1.23` into the field that will appear below, you also need to set the `model` and optionally the `firmwareRevision`
 
-## Version 5 and below
+## Version 5 & Below
 
 You need to find the `name`, `deviceUrl`, `channel`, `messageId`, `timestamp`, and `sign` of a device you wish to control locally.
 
