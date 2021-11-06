@@ -20,7 +20,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS110/R/RTL/1/2</td>
+<td>MSS110/NR/R/RTL/1/2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -103,9 +103,9 @@
 </td>
 </tr>
 <tr>
-<td>MDL110M</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td>MDL110/M</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MPD100</td>
@@ -118,7 +118,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL120/B/D/DR/J</td>
+<td>MSL120/B/D/DBR/DR/J</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
