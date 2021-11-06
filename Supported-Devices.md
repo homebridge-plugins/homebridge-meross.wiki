@@ -124,8 +124,8 @@
 </tr>
 <tr>
 <td>MSL210</td>
-<td align="center">⁉️</td>
-<td align="center">⁉️</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSL320/C/CP/CPR/M</td>
