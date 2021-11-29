@@ -184,6 +184,18 @@
 <tr>
 <td colspan="3">
 
+## Humidifiers
+
+</td>
+</tr>
+<tr>
+<td>MSXH0</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
 ## Rolling Motors
 
 </td>
