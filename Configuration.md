@@ -83,6 +83,12 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>Optional settings for Meross diffuser devices.<br>See [[Diffuser Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
+<td><code>humidifierDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross humidifier devices.<br>See [[Humidifier Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
 <td><code>garageDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
