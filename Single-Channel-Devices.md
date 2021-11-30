@@ -24,10 +24,10 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <tr>
 <td><code>name</code></td>
 <td align="center"><code>str</code></td>
-<td align="center">See <sup>1</sup></td>
+<td align="center">Yes</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>A label for this device, will be used as the HomeKit name if setting up a local device.<br><sup>1</sup> Required when device has been setup as local</td>
+<td>A label for this device, will be used as the HomeKit name if setting up a local device.</td>
 </tr>
 <tr>
 <td><code>serialNumber</code></td>
