@@ -38,12 +38,28 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 <td>32 digit serial number (uuid) of the device.</td>
 </tr>
 <tr>
+<td><code>connection</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>"default"</code></td>
+<td align="center"></td>
+<td>
+
+Connection method to use for this device. Must be one of:
+
+* `"default"` - to use a hybrid connection of local control when possible or revert to the cloud when necessary
+* `"cloud"` - only use cloud control
+* `"local"` - only use local control
+
+</td>
+</tr>
+<tr>
 <td><code>deviceUrl</code></td>
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
 <td align="center"></td>
-<td>Leave this field blank for cloud connection or enter the IP address of this device for local connection.</td>
+<td>IP address to use for the device when <code>connection</code> is <code>local</code>.</td>
 </tr>
 <tr>
 <td><code>ignoreDevice</code></td>
