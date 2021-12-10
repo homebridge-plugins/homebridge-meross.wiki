@@ -1,7 +1,5 @@
 ⚠️ It is recommended (and easier) to use the Homebridge/HOOBS UI plugin settings screen to configure the plugin
 
-> If you are using v5.0.3 or below, see [[Configuration (v5)]]
-
 ## Required Settings
 Add the following to your configuration file in the appropriate place. The following are the basic required fields.
 ```json
