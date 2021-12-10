@@ -53,19 +53,3 @@ typical Meross app for the initial setup.
 - From there you will find the `sign`,`timestamp`, and `messageId`.
 
 <img alt="homebridge-meross" src="https://user-images.githubusercontent.com/43026681/127475296-d2824a6a-6a22-4482-9e07-d1b27ec92f68.mov" width="200px">
-
-### Charles Proxy
-You will also have to obtain some information that the Meross mobile app uses in its HTTP request headers. The [Charles](https://www.charlesproxy.com) proxy application can be used to sniff the network requests sent from the iOS app.
-
-A detailed tutorial on how to set up Charles with your iOS device can be found [here](https://www.raywenderlich.com/641-charles-proxy-tutorial-for-ios).
-
-### Hardware Versions
-
-There are currently two hardware versions:
-
-<img src="https://user-images.githubusercontent.com/11139929/57955871-0cca8480-78c5-11e9-8185-6efd358bd1b1.png" width="400">
-
-There are some differences in requests sent between hardware version 1 and version 2. Note the brown and black markings. This is the information needed for your `config.json` file. Also note there is no 'channel' attribute for hardware version 1. You may safely set that to 0 in your config.
-
-<img src="https://user-images.githubusercontent.com/11139929/57955231-50bc8a00-78c3-11e9-9989-1d390cc7ca42.png" width="400">
-<img src="https://user-images.githubusercontent.com/11139929/57955272-6b8efe80-78c3-11e9-9bc0-2a54a97d9ac9.png" width="400">
