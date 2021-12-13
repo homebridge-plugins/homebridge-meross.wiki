@@ -51,7 +51,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS426/S</td>
+<td>MSS426/F/S</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
