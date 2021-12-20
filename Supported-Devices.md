@@ -36,7 +36,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS310/H/R</td>
+<td>MSS310/H/R/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
