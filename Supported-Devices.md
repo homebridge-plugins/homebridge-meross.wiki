@@ -15,11 +15,6 @@
 </td>
 </tr>
 <tr>
-<td>HP100A</td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
-</tr>
-<tr>
 <td>MSS110/NR/R/RTL/1/2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -148,7 +143,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS565</td>
+<td>MSS565/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
