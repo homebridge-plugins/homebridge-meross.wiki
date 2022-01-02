@@ -77,7 +77,7 @@ Connection method to use for this device. Must be one of:
 <td align="center"></td>
 <td>
 
-<sup>2</sup> Required when device has been setup as local
+<sup>1</sup> Required when device has been setup as local
 
 Set the model for this device. One of:
 
