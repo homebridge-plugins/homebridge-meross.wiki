@@ -191,6 +191,23 @@
 <tr>
 <td colspan="3">
 
+## Garage Doors
+
+</td>
+</tr>
+<tr>
+<td>MSG100</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MSG200</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
 ## Rolling Motors
 
 </td>
@@ -203,17 +220,15 @@
 <tr>
 <td colspan="3">
 
-## Garage Doors
+## Baby Light/Sound Devices
 
 </td>
 </tr>
 <tr>
-<td>MSG100</td>
-<td align="center">🟢</td>
-<td align="center">🟢</td>
+<td colspan="3"><i>Info</i></td>
 </tr>
 <tr>
-<td>MSG200</td>
+<td>HP110A/HK</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
