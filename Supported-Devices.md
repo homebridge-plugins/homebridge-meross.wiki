@@ -225,7 +225,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Info</i></td>
+<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately.</i></td>
 </tr>
 <tr>
 <td>HP110A/HK</td>
