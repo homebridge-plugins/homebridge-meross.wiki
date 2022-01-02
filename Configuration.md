@@ -105,6 +105,12 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>Optional settings for Meross rolling motor devices.<br>See [[Roller Devices]] for a further explanation about this option and configuration examples.</td>
 </tr>
 <tr>
+<td><code>babyDevices</code></td>
+<td align="center"><code>array</code></td>
+<td align="center"><code>[]</code></td>
+<td>Optional settings for Meross baby light/sound devices.<br>See [[Baby Devices]] for a further explanation about this option and configuration examples.</td>
+</tr>
+<tr>
 <td><code>sensorDevices</code></td>
 <td align="center"><code>array</code></td>
 <td align="center"><code>[]</code></td>
