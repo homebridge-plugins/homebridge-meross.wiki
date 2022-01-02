@@ -27,22 +27,10 @@ Add the following to your configuration file in the appropriate place. The follo
 <th>Explanation</th>
 </thead>
 <tr>
-<td><code>cloudRefreshRate</code></td>
-<td align="center"><code>int</code></td>
-<td align="center"><code>0</code></td>
-<td>Number of seconds between polls to devices using cloud connection. Should not be needed since the plugin supports real-time updates. Must be <code>30</code> or more. If <code>0</code> is set then a value of <code>600</code> will be used.</td>
-</tr>
-<tr>
-<td><code>refreshRate</code></td>
-<td align="center"><code>int</code></td>
-<td align="center"><code>5</code></td>
-<td>Number of seconds between polls to local Meross devices. Must be <code>5</code> or more. If <code>0</code> is set then a value of <code>600</code> will be used.</td>
-</tr>
-<tr>
-<td><code>disableDeviceLogging</code></td>
+<td><code>ignoreHKNative</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
-<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config.</td>
+<td>If <code>true</code>, the plugin will attempt to match known HomeKit native models to your devices and skip them.</td>
 </tr>
 <tr>
 <td><code>debug</code></td>
@@ -55,6 +43,24 @@ Add the following to your configuration file in the appropriate place. The follo
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
 <td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
+</tr>
+<tr>
+<td><code>disableDeviceLogging</code></td>
+<td align="center"><code>bool</code></td>
+<td align="center"><code>false</code></td>
+<td>Global logging setting for accessory status changes. If <code>true</code> then accessory status changes will not be logged. This can also be set per accessory later in the config.</td>
+</tr>
+<tr>
+<td><code>cloudRefreshRate</code></td>
+<td align="center"><code>int</code></td>
+<td align="center"><code>0</code></td>
+<td>Number of seconds between polls to devices using cloud connection. Should not be needed since the plugin supports real-time updates. Must be <code>30</code> or more. If <code>0</code> is set then a value of <code>600</code> will be used.</td>
+</tr>
+<tr>
+<td><code>refreshRate</code></td>
+<td align="center"><code>int</code></td>
+<td align="center"><code>5</code></td>
+<td>Number of seconds between polls to local Meross devices. Must be <code>5</code> or more. If <code>0</code> is set then a value of <code>600</code> will be used.</td>
 </tr>
 <tr>
 <td><code>singleDevices</code></td>
