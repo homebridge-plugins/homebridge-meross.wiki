@@ -240,7 +240,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Cloud connection required to obtain a list of subdevices per hub</i></td>
+<td colspan="3"><i>Cloud connection required to obtain a list of subdevices per hub.</i></td>
 </tr>
 <tr>
 <td>MSH300/HK</td>
