@@ -5,7 +5,7 @@
 <th>Local Support</th>
 </thead>
 <tr>
-<td colspan="3"><i>If you have a device to add to this list or confirm support for, please comment on <a href="https://github.com/bwp91/homebridge-meross/issues/300">this issue</a></i></td>
+<td colspan="3"><i>If you have a device to add to this list or confirm support for, please comment on <a href="https://github.com/bwp91/homebridge-meross/issues/300">this issue →</a></i></td>
 </tr>
 <tr>
 <td colspan="3">
@@ -225,7 +225,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately.</i></td>
+<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately <a href="https://github.com/bwp91/homebridge-meross/wiki/Baby-Devices#adding-to-homekit">read more →</a></i></td>
 </tr>
 <tr>
 <td>HP110A/HK</td>
@@ -240,7 +240,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Cloud connection required to obtain a list of subdevices per hub.</i></td>
+<td colspan="3"><i>Cloud connection required to obtain a list of subdevices per hub</i></td>
 </tr>
 <tr>
 <td>MSH300/HK</td>
