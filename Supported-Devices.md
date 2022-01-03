@@ -123,7 +123,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL320/C/CP/CPR/M</td>
+<td>MSL320/C/CP/CPR/CR/M</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
