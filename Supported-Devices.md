@@ -26,7 +26,7 @@
 </tr>
 
 <tr>
-<td>MSS210/N/RTL</td>
+<td>MSS210/N/R/RTL</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
