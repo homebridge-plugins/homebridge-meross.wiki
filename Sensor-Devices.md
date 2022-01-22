@@ -60,6 +60,7 @@ The easiest way to customise these devices is via the Homebridge/HOOBS UI. Howev
 Set the model for this device. One of:
 
 * `"MSH300"`
+* `"MSH300HK"`
 
 </td>
 </tr>
