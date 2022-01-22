@@ -68,7 +68,7 @@ Set the model for this device. One of:
 <td align="center"><code>str</code></td>
 <td align="center">No</td>
 <td align="center"><code>""</code></td>
-<td align="center"><code></code></td>
+<td align="center"></td>
 <td>A comma-separated list of subdevice ids to ignore for this device.</td>
 </tr>
 <tr>
