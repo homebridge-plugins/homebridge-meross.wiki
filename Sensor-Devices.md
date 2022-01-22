@@ -64,6 +64,14 @@ Set the model for this device. One of:
 </td>
 </tr>
 <tr>
+<td><code>ignoreSubdevices</code></td>
+<td align="center"><code>str</code></td>
+<td align="center">No</td>
+<td align="center"><code>""</code></td>
+<td align="center"><code></code></td>
+<td>A comma-separated list of subdevice ids to ignore for this device.</td>
+</tr>
+<tr>
 <td><code>lowBattThreshold</code></td>
 <td align="center"><code>int</code></td>
 <td align="center">No</td>
