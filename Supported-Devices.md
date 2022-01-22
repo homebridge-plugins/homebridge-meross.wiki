@@ -5,9 +5,6 @@
 <th>Local Support</th>
 </thead>
 <tr>
-<td colspan="3"><i>If you have a device to add to this list or confirm support for, please comment on <a href="https://github.com/bwp91/homebridge-meross/issues/300">this issue →</a></i></td>
-</tr>
-<tr>
 <td colspan="3">
 
 ## Switches/Outlets
