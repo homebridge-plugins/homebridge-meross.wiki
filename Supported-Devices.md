@@ -17,7 +17,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS120B</td>
+<td>MSS120B/BR</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -38,7 +38,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS425/E/F</td>
+<td>MSS425/E/EX/F</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
