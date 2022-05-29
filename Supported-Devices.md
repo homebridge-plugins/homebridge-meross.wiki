@@ -135,6 +135,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSL610</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS560/M/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
