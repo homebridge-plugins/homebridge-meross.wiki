@@ -227,6 +227,18 @@
 <tr>
 <td colspan="3">
 
+## Thermostats
+
+</td>
+</tr>
+<tr>
+<td>MTS200/HK</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
 ## Baby Light/Sound Devices
 
 </td>
