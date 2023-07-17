@@ -12,6 +12,11 @@
 </td>
 </tr>
 <tr>
+<td>MSP843P</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS110/NR/R/RTL/1/2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -23,7 +28,7 @@
 </tr>
 
 <tr>
-<td>MSS210/N/R/RTL</td>
+<td>MSS210/N/P/R/RTL</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -110,7 +115,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL120/B/D/DBR/DR/J</td>
+<td>MSL120/B/D/DA/DBR/DR/J</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -251,6 +256,11 @@
 </tr>
 <tr>
 <td>→ MS100</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MS400</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
