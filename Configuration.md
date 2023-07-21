@@ -33,18 +33,6 @@ Add the following to your configuration file in the appropriate place. The follo
 <td>If <code>true</code>, the plugin will attempt to match known HomeKit native models to your devices and skip them.</td>
 </tr>
 <tr>
-<td><code>debug</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>Global logging setting for the plugin. If <code>true</code> then debug information will be added to the log. This can also be set per accessory later in the config.</td>
-</tr>
-<tr>
-<td><code>disablePlugin</code></td>
-<td align="center"><code>bool</code></td>
-<td align="center"><code>false</code></td>
-<td>If <code>true</code>, the plugin will remove all accessories and not load the plugin on restart.</td>
-</tr>
-<tr>
 <td><code>disableDeviceLogging</code></td>
 <td align="center"><code>bool</code></td>
 <td align="center"><code>false</code></td>
