@@ -43,7 +43,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS425/E/EX/F</td>
+<td>MSS425/E/EX/F/FC</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
