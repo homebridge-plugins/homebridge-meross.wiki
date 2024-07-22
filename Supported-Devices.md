@@ -17,16 +17,30 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSP844</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MSS105</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS110/NR/R/RTL/1/2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS120B/BR</td>
+<td>MSS115</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
-
+<tr>
+<td>MSS120/B/BR</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
 <tr>
 <td>MSS210/N/P/R/RTL</td>
 <td align="center">🟢</td>
@@ -89,6 +103,11 @@
 </tr>
 <tr>
 <td>MSS810</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>SP425EW/FW</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -156,6 +175,18 @@
 </tr>
 <tr>
 <td>MSS570/X</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td colspan="3">
+
+## Fans
+
+</td>
+</tr>
+<tr>
+<td>MFC100</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -237,6 +268,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MTS960</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td colspan="3">
 
 ## Baby Light/Sound Devices
@@ -267,7 +303,7 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>→ MS100</td>
+<td>→ MS100/F</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
@@ -283,6 +319,11 @@
 </tr>
 <tr>
 <td>→ MTS150</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>MS600</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
