@@ -325,6 +325,6 @@
 <tr>
 <td>MS600</td>
 <td align="center">🟢</td>
-<td align="center">🔴</td>
+<td align="center">🟢</td>
 </tr>
 </table>
