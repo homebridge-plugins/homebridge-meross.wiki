@@ -27,7 +27,7 @@ The plugin uses an account 'user key' which is linked to your Meross account. Th
 * If you have configured your Meross username and password into the plugin then the plugin will already have access to this 'key' so no action is needed
 * If you don't have your Meross username and password configured then you need to find and configure this key manually
   * **Easier Method**: You can find this key by enabling plugin debug mode on a beta version and entering your Meross username and password into the configuration once. Restart the plugin and your 'key' will be shown in the log. You can then remove your Meross username and password from the configuration again and enter the key.
-  * **Harder Method**: You can [see the structure](https://github.com/bwp91/homebridge-meross/blob/a5a3b1418db0c3e9deb19d993a55120330c584a0/lib/connection/cloud/http.js#L19) of the HTTP request the plugin uses and you can use this to mimic your own HTTP request
+  * **Harder Method**: You can [see the structure](https://github.com/homebridge-plugins/homebridge-meross/blob/a5a3b1418db0c3e9deb19d993a55120330c584a0/lib/connection/cloud/http.js#L19) of the HTTP request the plugin uses and you can use this to mimic your own HTTP request
 
 #### Device Setup
 

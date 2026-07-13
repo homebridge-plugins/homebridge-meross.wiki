@@ -280,7 +280,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately <a href="https://github.com/bwp91/homebridge-meross/wiki/Baby-Devices#adding-to-homekit">read more →</a></i></td>
+<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately <a href="https://github.com/homebridge-plugins/homebridge-meross/wiki/Baby-Devices#adding-to-homekit">read more →</a></i></td>
 </tr>
 <tr>
 <td>HP110A/HK</td>

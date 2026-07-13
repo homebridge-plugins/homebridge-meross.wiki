@@ -1,7 +1,7 @@
 **Setup**
 * [[Installation]]
 * [[Configuration]]
-* [Beta Version](https://github.com/homebridge/homebridge/wiki/How-to-Install-Alternate-Plugin-Versions)
+* [[Beta Version]]
 * [[Node Version]]
 
 **Features**
@@ -12,6 +12,6 @@
 **Help/About**
 
 - [[Common Errors]]
-- [Support Request](https://github.com/bwp91/homebridge-meross/issues/new/choose)
-- [Changelog](https://github.com/bwp91/homebridge-meross/blob/latest/CHANGELOG.md)
+- [Support Request](https://github.com/homebridge-plugins/homebridge-meross/issues/new/choose)
+- [Changelog](https://github.com/homebridge-plugins/homebridge-meross/blob/latest/CHANGELOG.md)
 - [About Me](https://github.com/sponsors/bwp91)
