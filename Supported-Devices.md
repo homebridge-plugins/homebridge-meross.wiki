@@ -22,17 +22,32 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSS100</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS105</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS110/NR/R/RTL/1/2</td>
+<td>MSS110/C/NR/R/RTL/1/2</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>MSS115</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MSS305</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MSS315</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -57,7 +72,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS425/E/EX/F/FC</td>
+<td>MSS425/E/ER/EX/F/FC</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -67,7 +82,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS510/H/K/M/S/X</td>
+<td>MSS510/H/K/M/S/X/XR</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -107,6 +122,36 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MOP320</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>P11</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>PSX340</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>R10</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>R11</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>R21</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>SP425EW/FW</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -134,7 +179,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSL120/B/D/DA/DBR/DR/J</td>
+<td>MSL120/B/D/DA/DBR/DR/J/M</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -159,6 +204,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSL450</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSL610</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -174,7 +224,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MSS570/X</td>
+<td>MSS570/M/X</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -199,6 +249,11 @@
 </tr>
 <tr>
 <td>MOD100</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MOD150</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -244,6 +299,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSG150</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td colspan="3">
 
 ## Rolling Motors
@@ -256,6 +316,16 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MRS105</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MRS200</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td colspan="3">
 
 ## Thermostats
@@ -263,12 +333,27 @@
 </td>
 </tr>
 <tr>
-<td>MTS200/HK</td>
+<td>MTS200/B/HK</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
 <tr>
 <td>MTS960</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MTS205/B</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MTS215/B</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
+<td>MTS300</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -303,7 +388,42 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>MSH400</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>MSH450</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>→ MS100/F</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MS130/H</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MS200</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MST100</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ MST200</td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
+<td>→ GS559A</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
@@ -313,12 +433,12 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>→ MTS100V3</td>
+<td>→ MTS100/V3</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>→ MTS150</td>
+<td>→ MTS150/P</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
