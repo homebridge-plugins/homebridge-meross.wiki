@@ -4,8 +4,8 @@ Here are some of the common errors you may experience with the plugin and how to
 
 Entries in the log may be displayed as:
 
-- `Disabling plugin ... wrong account or password`
-- `Disabling plugin ... invalid credentials`
+- `Disabling cloud client as login failed - {...}` - the part in brackets is Meross's own reply, which says why
+- If no Meross Key is set either, this is followed by `Disabling plugin.` and `Neither of username and password nor user key has been configured, or there was an issue obtaining cloud devices.`
 
 To resolve:
 
@@ -17,11 +17,13 @@ To resolve:
 
 If your Meross account has multi-factor authentication enabled, the login will fail until you provide a code:
 
-1. A code will be sent to your account email address when the plugin tries to log in
+1. Get the current 6-digit code from your authenticator app
 2. Enter it in the **MFA Code** field in the plugin settings (`mfaCode`)
-3. Restart Homebridge
+3. Save and restart Homebridge quickly - codes only last about 30 seconds
 
-Once logged in, the session is cached and the code is no longer needed - you can remove it from the config.
+Without a valid code the log shows `Disabling cloud client as MFA code missing or incorrect - please update your config.`
+
+Once logged in, the session is cached and the code is no longer needed - you can remove it from the config. If the saved login later expires, you will need to enter a new code and restart.
 
 ## Failed To Save Cached Accessories
 
@@ -45,4 +47,4 @@ To resolve, enable the **Ignore HomeKit Native Devices** option (`ignoreHKNative
 
 ## Too Many Requests / Rate Limiting
 
-Meross's cloud limits how often you can log in. If you restart Homebridge many times in a short period you may see login failures with messages about too many requests. Wait a while (up to an hour) and try again - the plugin caches its login token to keep requests to a minimum.
+Meross's cloud limits how often you can log in. If you restart Homebridge many times in a short period, the login can fail, and Meross's reply in the `login failed - {...}` message will say so. Wait a while (up to an hour) and try again - the plugin caches its login token to keep requests to a minimum.
