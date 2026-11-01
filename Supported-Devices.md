@@ -333,7 +333,7 @@
 </td>
 </tr>
 <tr>
-<td>MTS200/B/HK</td>
+<td>MTS200/B</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -365,7 +365,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="3"><i>Only the sound function is available, accessory must be added to HomeKit separately <a href="https://github.com/homebridge-plugins/homebridge-meross/wiki/Baby-Devices#adding-to-homekit">read more →</a></i></td>
+<td colspan="3"><i>The sound part is a separate accessory that you add to HomeKit yourself. The night light appears with your other Homebridge accessories <a href="https://github.com/homebridge-plugins/homebridge-meross/wiki/Device-Tips#baby-lightsound-devices">read more →</a></i></td>
 </tr>
 <tr>
 <td>HP110A/HK</td>
@@ -428,6 +428,11 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
+<td>→ MA151<br><i>smoke alarm - battery level only for now</i></td>
+<td align="center">🟢</td>
+<td align="center">🔴</td>
+</tr>
+<tr>
 <td>→ MS400</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
@@ -443,7 +448,7 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>MS600</td>
+<td>MS600<br><i>local control in hybrid mode only - see <a href="https://github.com/homebridge-plugins/homebridge-meross/wiki/Local-Control">Local Control</a></i></td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
