@@ -1,6 +1,6 @@
 If you enter your Meross username and password in the configuration then the plugin will download a list of your supported devices into HomeKit.
 
-You can use the 'Hide From HomeKit' configuration option to remove and ignore any devices, for example if already-HomeKit-compatible devices appear twice in the Home app.
+If HomeKit native devices appear twice in the Home app, turn on **Ignore HomeKit Native Devices** - the plugin then skips models it knows are HomeKit native. There is a matching option for Matter models. You can also use the 'Hide From HomeKit' option to remove and ignore single devices.
 
 #### Benefits of Cloud Control (over local control)
 
