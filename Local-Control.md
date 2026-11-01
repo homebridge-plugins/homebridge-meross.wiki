@@ -13,43 +13,21 @@ It is recommended to give your devices fixed IPs from your router.
 * Remote devices - device does not need to be on the same network as Homebridge
 * Real-time updates - if a device is controlled outside of Homebridge (e.g. physically) then the change will appear instantly in HomeKit (no need for polling unlike local control)
 
-## Version 6 & Above
+## Setup
 
-The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been setup in the Meross app logged into this account.
-
-
-> **Note from v5**  
-    This version of the plugin removes the need to find the `messageId`, `timestamp`, and `sign` - the user key now generates these
-
+The plugin uses an account 'user key' which is linked to your Meross account. The devices must have been set up in the Meross app logged into this account.
 
 #### User Key Setup
 
 * If you have configured your Meross username and password into the plugin then the plugin will already have access to this 'key' so no action is needed
-* If you don't have your Meross username and password configured then you need to find and configure this key manually
-  * **Easier Method**: You can find this key by enabling plugin debug mode on a beta version and entering your Meross username and password into the configuration once. Restart the plugin and your 'key' will be shown in the log. You can then remove your Meross username and password from the configuration again and enter the key.
-  * **Harder Method**: You can [see the structure](https://github.com/homebridge-plugins/homebridge-meross/blob/a5a3b1418db0c3e9deb19d993a55120330c584a0/lib/connection/cloud/http.js#L19) of the HTTP request the plugin uses and you can use this to mimic your own HTTP request
+* If you don't want your Meross username and password in the configuration, you can find the key and enter it instead:
+  * Enter your Meross email and password, turn on **Show Meross User Key**, and restart. The key is shown as a warning in the log when the plugin next logs in to Meross
+  * Then remove your email and password, and enter the key in **Meross Key**
+  * To see how the key is used, look at the [HTTP request the plugin makes](https://github.com/homebridge-plugins/homebridge-meross/blob/latest/lib/connection/http.js)
 
 #### Device Setup
 
-* In the 'Device Settings' section of the configuration, add an entry for each of your devices to control locally
-* In the 'Connection Type' field, select 'Force Local Control' and enter the local IP address of the device e.g. `192.168.1.23` into the field that will appear below, you also need to set the `model` and optionally the `firmwareRevision`
-
-## Version 5 & Below
-
-You need to find the `name`, `deviceUrl`, `channel`, `messageId`, `timestamp`, and `sign` of a device you wish to control locally.
-
-If you're setting this plug up fresh, make sure you go through the
-typical Meross app for the initial setup.
-
-### HTTP Catcher
-
-- Download and Install [HTTP Catcher](https://apps.apple.com/us/app/http-catcher/id1445874902).
-- Click Configure and then Allow to setup/enable VPN.
-- Then Click Start to start collecting requests.
-- You will now go into the meross app and turn on the outlet that you want to first setup.
-- Return to the [HTTP Catcher](https://apps.apple.com/us/app/http-catcher/id1445874902) App, Search for the IP Address of your meross plug in `Search URL`.
-- You will see an `application/json` Post to `/config`, with a `200` Response.
-- Click into that and hit Response header.
-- From there you will find the `sign`,`timestamp`, and `messageId`.
-
-<img alt="homebridge-meross" src="https://user-images.githubusercontent.com/43026681/127475296-d2824a6a-6a22-4482-9e07-d1b27ec92f68.mov" width="200px">
+* In the section for your device type (for example **Single Channel Devices**), add an entry for each device to control locally, with its local IP address (e.g. `192.168.1.23`), its `model` and optionally its `firmwareRevision`
+* With only a Meross Key (no email and password), every entry with an IP address and model is controlled locally
+* With your email and password entered, a **Connection Type** field appears for each device - select **Force Local Control (with configured IP)** to control that device locally
+* MS600 sensors cannot be set up as local-only, but use local control in **Hybrid** mode
