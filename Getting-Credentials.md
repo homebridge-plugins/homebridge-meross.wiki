@@ -1,1 +1,0 @@
-See [Local Control v5](https://github.com/homebridge-plugins/homebridge-meross/wiki/Local-Control#version-5-and-below).
