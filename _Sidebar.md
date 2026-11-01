@@ -6,6 +6,7 @@
 
 **Features**
 * [[Supported Devices]]
+* [[Device Tips]]
 * [[Cloud Control]]
 * [[Local Control]]
 
