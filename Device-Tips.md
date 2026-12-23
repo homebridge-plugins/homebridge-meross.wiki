@@ -31,7 +31,9 @@ Use **Hide Channels** to hide the "All On/Off" accessory (channel `0`) or any ot
 
 ## Roller Shutters and Blinds
 
-A roller motor appears as a Window Blind/Covering. **Show As** can show it as a **Door** or a **Window** instead - this only works for a motor that already appears as a Window Blind/Covering. **Reverse Polarity** does not apply to motors that appear as a Window Blind/Covering.
+- Newer roller motors (hardware version 6 to 9) appear as a Window Blind/Covering. **Show As** can show these as a **Door** or a **Window** instead.
+- Older motors appear as three switches: Open, Close and Stop. **Reverse Polarity** only applies to these.
+- If you use only a Meross Key, without your email and password, you always get the three switches.
 
 ## Baby Light/Sound Devices
 
