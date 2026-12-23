@@ -21,13 +21,16 @@ The plugin uses an account 'user key' which is linked to your Meross account. Th
 
 * If you have configured your Meross username and password into the plugin then the plugin will already have access to this 'key' so no action is needed
 * If you don't want your Meross username and password in the configuration, you can find the key and enter it instead:
-  * Enter your Meross email and password, turn on **Show Meross User Key**, and restart. The key is shown as a warning in the log when the plugin next logs in to Meross
+  * Enter your Meross email and password, turn on **Show Meross User Key**, and restart. The key is shown as a warning in the log when the plugin next logs in to Meross. If the plugin was already logged in, it uses its saved login and the key may not appear, so it is easiest to turn this on when you first enter your email and password
   * Then remove your email and password, and enter the key in **Meross Key**
-  * To see how the key is used, look at the [HTTP request the plugin makes](https://github.com/homebridge-plugins/homebridge-meross/blob/latest/lib/connection/http.js)
+  * To see how the key is used, look at the [local request the plugin makes](https://github.com/homebridge-plugins/homebridge-meross/blob/latest/lib/platform.js)
 
 #### Device Setup
 
-* In the section for your device type (for example **Single Channel Devices**), add an entry for each device to control locally, with its local IP address (e.g. `192.168.1.23`), its `model` and optionally its `firmwareRevision`
+* In the section for your device type (for example **Single-Channel Devices**), add an entry for each device to control locally:
+  * Fill in the **Name** and the **Device UUID** first (32 characters, shown in the Homebridge log)
+  * Then enter its local IP address (e.g. `192.168.1.23`) and its model. The firmware version is optional
 * With only a Meross Key (no email and password), every entry with an IP address and model is controlled locally
 * With your email and password entered, a **Connection Type** field appears for each device - select **Force Local Control (with configured IP)** to control that device locally
 * MS600 sensors cannot be set up as local-only, but use local control in **Hybrid** mode
+* Hubs (MSH300, MSH300HK, MSH400 and MSH450), and the sensors and valves joined to them, need your Meross email and password. They cannot be set up as local-only
