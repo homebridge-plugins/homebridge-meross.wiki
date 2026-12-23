@@ -100,6 +100,7 @@ Optional settings for Meross fan controllers.
 | `connection` | `string` | - | Connection Type |
 | `deviceUrl` | `string` | - | Enter the IP address of this device for local connection. |
 | `ignoreDevice` | `boolean` | - | If true, this accessory will be removed and ignored from HomeKit. |
+| `hideLight` | `boolean` | - | If true, the light service for this fan controller will be removed from HomeKit while keeping the fan service available. |
 | `model` | `string` | - | The model of this device. |
 | `firmwareRevision` | `string` | - | For local devices, HomeKit will show this as the firmware version. |
 | `userkey` | `string` | - | Override the user key for this device if it is registered to a different Meross account. |
