@@ -18,7 +18,7 @@ To resolve:
 If your Meross account has multi-factor authentication enabled, the login will fail until you provide a code:
 
 1. Get the current 6-digit code from your authenticator app
-2. Enter it in the **MFA Code** field in the plugin settings (`mfaCode`)
+2. Enter it in the **Meross MFA Code** field in the plugin settings (`mfaCode`)
 3. Save and restart Homebridge quickly - codes only last about 30 seconds
 
 Without a valid code the log shows `Disabling cloud client as MFA code missing or incorrect - please update your config.`
