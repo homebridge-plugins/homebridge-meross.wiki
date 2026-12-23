@@ -1,4 +1,4 @@
-If you enter your Meross username and password in the configuration then the plugin will download a list of your supported devices into HomeKit.
+If you enter your Meross username and password in the configuration then the plugin will download a list of your supported devices into HomeKit. By default the plugin tries local control first, then the cloud. Choose **Force Cloud Control** for a device to use only the cloud.
 
 If HomeKit native devices appear twice in the Home app, turn on **Ignore HomeKit Native Devices** - the plugin then skips models it knows are HomeKit native. There is a matching option for Matter models. You can also use the 'Hide From HomeKit' option to remove and ignore single devices.
 
