@@ -42,6 +42,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSS301</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MSS305</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -122,6 +127,11 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
+<td>MSS815</td>
+<td align="center">🟢</td>
+<td align="center">🟢</td>
+</tr>
+<tr>
 <td>MOP320</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
@@ -169,7 +179,7 @@
 <td align="center">🟢</td>
 </tr>
 <tr>
-<td>MPD100</td>
+<td>MPD100/P</td>
 <td align="center">🟢</td>
 <td align="center">🟢</td>
 </tr>
@@ -433,7 +443,7 @@
 <td align="center">🔴</td>
 </tr>
 <tr>
-<td>→ MS400</td>
+<td>→ MS400/MS405</td>
 <td align="center">🟢</td>
 <td align="center">🔴</td>
 </tr>
